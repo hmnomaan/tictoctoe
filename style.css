@@ -1,3 +1,4 @@
+
 :root {
     --bg-color: #0f172a;
     --card-bg: #1e293b;
@@ -16,4 +17,55 @@ body {
     align-items: center;
     height: 100vh;
     margin: 0;
+}
+
+.container {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+.setup { margin-bottom: 1.5rem; }
+
+select, button {
+    padding: 0.5rem;
+    border-radius: 0.4rem;
+    border: none;
+    background: #334155;
+    color: white;
+    cursor: pointer;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-gap: 10px;
+    margin-top: 1rem;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background: #334155;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.cell:hover { background: #475569; }
+.cell.x { color: var(--x-color); }
+.cell.o { color: var(--o-color); }
+
+.status {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: var(--accent);
 }
